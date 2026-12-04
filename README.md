@@ -13,11 +13,11 @@
 
   <h1>¡Hola! Soy Javier <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="28" alt="saludo" /></h1>
 
-  <h3>Software Developer · AI & Big Data Enthusiast</h3>
+  <h3>Software Developer · AI & Big Data Especialist</h3>
 
   <p>
-    Desarrollo software, experimento con inteligencia artificial<br/>
-    y convierto ideas en proyectos.
+    Desarrollo software, especializado en proyectos con inteligencia artificial<br/>
+    Convierto ideas en proyectos y soluciones.
   </p>
 
   <p>
@@ -35,14 +35,14 @@
 
 ---
 
-## `whoami`
+## `Who Am I?`
 
-Soy **Javier Molina**, desarrollador de software con especial interés en el backend, la inteligencia artificial y el análisis de datos.
+Soy **Javier Molina**, desarrollador de software especializado en la inteligencia artificial y el análisis de datos BIG DATA.
 
-Me gusta aprender construyendo: desde aplicaciones móviles y servicios backend hasta pequeños experimentos con IA, automatización y bases de datos.
+Me gusta aprender construyendo: desde aplicaciones móviles y servicios backend hasta experimentos con IA, automatización y bases de datos.
 
 - 🎓 Formación en **Desarrollo de Aplicaciones Multiplataforma (DAM)**.
-- 🧠 Ampliando conocimientos en **IA y Big Data**.
+- 🧠 Especializado en **IA y Big Data**.
 - 💻 Disfruto especialmente trabajando en lógica de negocio, APIs y bases de datos.
 - 🌍 Experiencia internacional Erasmus+ en Bruselas.
 - 🚀 Siempre abierto a aprender tecnologías nuevas y colaborar en proyectos interesantes.
@@ -79,7 +79,7 @@ Estoy preparando y organizando mis proyectos para publicarlos con documentación
 
 | Proyecto | Qué estoy construyendo | Tecnologías |
 |:--|:--|:--|
-| **RETOX** | Aplicación móvil para la gestión colaborativa de espacios de trabajo. | Kotlin · Jetpack Compose · Supabase · Room |
+| **JUNTOS** | Aplicación móvil para la gestión colaborativa de espacios de trabajo. | Kotlin · Jetpack Compose · Supabase · Room |
 | **Sakila Graph** | Migración y exploración de una base de datos relacional mediante un modelo de grafos. | Neo4j · Cypher · Docker |
 | **AIML Chatbot** | Chatbot de asistencia con interfaz de escritorio. | Python · AIML · CustomTkinter |
 | **Energy Poverty Model** | Sistema de inferencia difusa para analizar situaciones de pobreza energética. | Python · scikit-fuzzy |
@@ -104,9 +104,9 @@ Estoy preparando y organizando mis proyectos para publicarlos con documentación
 $ cat learning.log
 
 [+] Artificial Intelligence & Big Data
-[+] Backend architecture and API development
-[+] Data engineering and graph databases
-[+] Cloud technologies and automation
+[+] Deep learning and Machine learning with Python bookstores
+[+] Data engineering and graph databases with R
+[+] Cloud technologies and automation (AWS
 ```
 
 ## `outside_the_code`
