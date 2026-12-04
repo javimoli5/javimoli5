@@ -45,15 +45,6 @@ Me gusta aprender construyendo: desde aplicaciones móviles y servicios backend 
 - 🌍 Experiencia internacional Erasmus+ en Bruselas.
 - 🚀 Siempre abierto a aprender tecnologías nuevas y colaborar en proyectos interesantes.
 
-```text
-Javier@github
--------------------------------
-Role       Software Developer
-Focus      Backend · AI · Data
-Location   Ciudad Real, Spain
-Currently  Building, learning & experimenting
-```
-
 ## `tech_stack`
 
 Tecnologías y herramientas con las que trabajo o estoy aprendiendo:
