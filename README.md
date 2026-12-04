@@ -5,11 +5,9 @@
 
 <div align="center">
 
-  <img src="assets/banner.svg" alt="Javimoli5 — Software, AI & Data" width="100%" />
+  <img src="assets/banner.svg" alt="Javier Molina-Prados — Software, AI & Data" width="100%" />
 
   <br/>
-
-  <h1>¡Hola! Soy Javier <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="28" alt="saludo" /></h1>
 
   <h3>Software Developer · AI & Big Data Especialist</h3>
 
