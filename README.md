@@ -71,9 +71,15 @@ Estoy preparando y organizando mis proyectos para publicarlos con documentación
 | **Energy Poverty Model** | Sistema de inferencia difusa para analizar situaciones de pobreza energética. | Python · scikit-fuzzy |
 | **Cloud Architecture** | Diseño y estimación de costes de infraestructura en la nube. | AWS |
 
-## `outside_the_code`
+## `contributions`
 
-Cuando no estoy programando, también disfruto aprendiendo idiomas, participando en proyectos educativos y trabajando en actividades de voluntariado y tiempo libre.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/javimoli5/javimoli5/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/javimoli5/javimoli5/output/github-contribution-grid-snake.svg">
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/javimoli5/javimoli5/output/github-contribution-grid-snake.svg">
+  </picture>
+</p>
 
 <div align="center">
 
