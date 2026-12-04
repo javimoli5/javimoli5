@@ -71,13 +71,9 @@ Estoy preparando y organizando mis proyectos para publicarlos con documentación
 | **Energy Poverty Model** | Sistema de inferencia difusa para analizar situaciones de pobreza energética. | Python · scikit-fuzzy |
 | **Cloud Architecture** | Diseño y estimación de costes de infraestructura en la nube. | AWS |
 
-> Los repositorios se enlazarán aquí cuando estén publicados. Prefiero mostrar proyectos documentados y reproducibles antes que añadir enlaces vacíos.
-
 ## `outside_the_code`
 
 Cuando no estoy programando, también disfruto aprendiendo idiomas, participando en proyectos educativos y trabajando en actividades de voluntariado y tiempo libre.
-
----
 
 <div align="center">
 
@@ -90,12 +86,6 @@ Cuando no estoy programando, también disfruto aprendiendo idiomas, participando
   <a href="https://github.com/javimoli5">
     Explora mis repositorios
   </a>
-
-  <br/><br/>
-
-  <img src="https://img.shields.io/badge/Made%20with-curiosity-0E9AA7?style=flat-square" alt="Made with curiosity"/>
-
-  <br/>
 
   <sub>Building things, one commit at a time. · © Javier</sub>
 
