@@ -43,8 +43,7 @@ Me gusta aprender construyendo: desde aplicaciones móviles y servicios backend 
 - 🧠 Especializado en **IA y Big Data**.
 - 💻 Disfruto especialmente trabajando en lógica de negocio, APIs y bases de datos.
 - 🌍 Experiencia internacional Erasmus+ en Bruselas.
-- 🚀 Siempre abierto a aprender tecnologías nuevas y colaborar en proyectos interesantes.
-
+  
 ## `tech_stack`
 
 Tecnologías y herramientas con las que trabajo o estoy aprendiendo:
@@ -75,28 +74,6 @@ Estoy preparando y organizando mis proyectos para publicarlos con documentación
 | **Cloud Architecture** | Diseño y estimación de costes de infraestructura en la nube. | AWS |
 
 > Los repositorios se enlazarán aquí cuando estén publicados. Prefiero mostrar proyectos documentados y reproducibles antes que añadir enlaces vacíos.
-
-## `github_stats`
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=javimoli5&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=2F81F7&text_color=C9D1D9&rank_icon=github" alt="Estadísticas de GitHub de Javier"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=javimoli5&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=8" alt="Lenguajes más utilizados"/>
-</div>
-
-<div align="center">
-  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=javimoli5&hide_border=true&background=0D1117&ring=2F81F7&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" alt="Racha de contribuciones"/>
-</div>
-
-## `currently_learning`
-
-```bash
-$ cat learning.log
-
-[+] Artificial Intelligence & Big Data
-[+] Deep learning and Machine learning with Python bookstores
-[+] Data engineering and graph databases with R
-[+] Cloud technologies and automation (AWS
-```
 
 ## `outside_the_code`
 
