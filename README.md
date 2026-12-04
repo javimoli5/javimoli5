@@ -9,13 +9,6 @@
 
   <br/>
 
-  <h3>Software Developer · AI & Big Data Especialist</h3>
-
-  <p>
-    Desarrollo software, especializado en proyectos con inteligencia artificial<br/>
-    Convierto ideas en proyectos y soluciones.
-  </p>
-
   <p>
     <a href="https://www.linkedin.com/in/javier-molina-prados-moreno-manzanaro-a41081223/">
       <img src="https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
@@ -31,7 +24,7 @@
 
 ---
 
-## `Who Am I?`
+## `HOLA!!!?`
 
 Soy **Javier Molina**, desarrollador de software especializado en la inteligencia artificial y el análisis de datos BIG DATA.
 
@@ -42,7 +35,7 @@ Me gusta aprender construyendo: desde aplicaciones móviles y servicios backend 
 - 💻 Disfruto especialmente trabajando en lógica de negocio, APIs y bases de datos.
 - 🌍 Experiencia internacional Erasmus+ en Bruselas.
   
-## `tech_stack`
+## `Tech Stack`
 
 Tecnologías y herramientas con las que trabajo o estoy aprendiendo:
 
@@ -59,7 +52,7 @@ Tecnologías y herramientas con las que trabajo o estoy aprendiendo:
   <img src="https://img.shields.io/badge/Big_Data-Learning-0E9AA7?style=flat-square" alt="Big Data"/>
 </p>
 
-## `contributions`
+## `Contribuciones`
 
 <p align="center">
   <picture>
@@ -70,9 +63,8 @@ Tecnologías y herramientas con las que trabajo o estoy aprendiendo:
 </p>
 
 <div align="center">
-
+  
   **¿Tienes una idea o te apetece colaborar?**
-
   <a href="https://www.linkedin.com/in/javier-molina-prados-moreno-manzanaro-a41081223/">
     Hablemos en LinkedIn
   </a>
