@@ -9,8 +9,6 @@
 
   <br/>
 
-  <img src="https://github.com/javimoli5.png" alt="Foto de perfil de Javier" width="145" style="border-radius: 50%;" />
-
   <h1>¡Hola! Soy Javier <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="28" alt="saludo" /></h1>
 
   <h3>Software Developer · AI & Big Data Especialist</h3>
