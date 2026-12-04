@@ -59,18 +59,6 @@ Tecnologías y herramientas con las que trabajo o estoy aprendiendo:
   <img src="https://img.shields.io/badge/Big_Data-Learning-0E9AA7?style=flat-square" alt="Big Data"/>
 </p>
 
-## `featured_work`
-
-Estoy preparando y organizando mis proyectos para publicarlos con documentación, capturas y ejemplos de uso.
-
-| Proyecto | Qué estoy construyendo | Tecnologías |
-|:--|:--|:--|
-| **JUNTOS** | Aplicación móvil para la gestión colaborativa de espacios de trabajo. | Kotlin · Jetpack Compose · Supabase · Room |
-| **Sakila Graph** | Migración y exploración de una base de datos relacional mediante un modelo de grafos. | Neo4j · Cypher · Docker |
-| **AIML Chatbot** | Chatbot de asistencia con interfaz de escritorio. | Python · AIML · CustomTkinter |
-| **Energy Poverty Model** | Sistema de inferencia difusa para analizar situaciones de pobreza energética. | Python · scikit-fuzzy |
-| **Cloud Architecture** | Diseño y estimación de costes de infraestructura en la nube. | AWS |
-
 ## `contributions`
 
 <p align="center">
