@@ -54,15 +54,7 @@ Tecnologías y herramientas con las que trabajo o estoy aprendiendo:
 
 ## `Contribuciones`
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/javimoli5/javimoli5/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/javimoli5/javimoli5/output/github-contribution-grid-snake.svg">
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/javimoli5/javimoli5/output/github-contribution-grid-snake.svg">
-  </picture>
-</p>
 
-<div align="center">
   
   **¿Tienes una idea o te apetece colaborar?**
   <a href="https://www.linkedin.com/in/javier-molina-prados-moreno-manzanaro-a41081223/">
