@@ -12,6 +12,12 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+
+      - name: Comprobar token
+        run: |
+          curl -s -H "Authorization: bearer ${{ secrets.SNAKE_TOKEN }}" -X POST -d '{"query":"query { viewer { login contributionsCollection { contributionCalendar { totalContributions } } } }"}' https://api.github.com/graphql
+
+    
       - name: Generate snake animation
         uses: Platane/snk@v3
         with:
